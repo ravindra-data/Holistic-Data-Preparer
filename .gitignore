@@ -1,0 +1,7 @@
+.ipynb_checkpoints/
+combined_credit_data.csv
+cleaned_data.csv
+outlier_treated_data.csv
+engineered_data.csv
+scaled_data.csv
+constructed_data.csv
